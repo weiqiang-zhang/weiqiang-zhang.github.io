@@ -3,19 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weiqiang Zhang — PhD Candidate in Economics, Freie Universität Berlin</title>
-<meta name="description" content="Weiqiang Zhang is a PhD candidate in Economics at Freie Universität Berlin, working on political economy, labor economics, and institutions.">
+<title>Weiqiang Zhang | Economics, Freie Universität Berlin</title>
+<meta name="description" content="Weiqiang Zhang is a PhD candidate in economics at Freie Universität Berlin working on the political economy of China.">
 <meta name="author" content="Weiqiang Zhang">
 
-<!-- Open Graph / social preview -->
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Weiqiang Zhang — PhD Candidate in Economics, FU Berlin">
-<meta property="og:description" content="Political economy · Labor economics · Institutional economics · Development economics">
+<meta property="og:title" content="Weiqiang Zhang, PhD candidate in economics, Freie Universität Berlin">
+<meta property="og:description" content="Political economy of China, institutions, development, innovation.">
 <meta property="og:image" content="https://weiqiang-zhang.github.io/assets/photo.jpg">
 <meta property="og:url" content="https://weiqiang-zhang.github.io/">
 <link rel="canonical" href="https://weiqiang-zhang.github.io/">
 
-<!-- 结构化数据：帮 Google 把「Weiqiang Zhang」和「经济学 / FU Berlin」关联起来 -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,7 +35,7 @@
   ],
   "knowsAbout": [
     "Political Economy", "Institutional Economics", "Development Economics",
-    "Labor Economics", "Energy Economics", "Environmental Policy", "Applied Econometrics"
+    "Labor Economics", "Economics of Innovation", "Applied Econometrics"
   ],
   "sameAs": [
     "https://orcid.org/0000-0002-1690-3701",
@@ -46,342 +44,301 @@
 }
 </script>
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Georgia,serif'>WZ</text></svg>">
+<script>document.documentElement.classList.add('js')</script>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%232E6A57'/><text x='50' y='67' font-size='50' text-anchor='middle' font-family='Georgia,serif' fill='white'>WZ</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 
 <style>
   :root{
-    --ink:#1a1a1a;
-    --muted:#5c5c5c;
-    --line:#e2e0dc;
-    --bg:#fdfcfa;
-    --accent:#1f4e79;
-    --accent-soft:#f0f4f8;
-    --maxw:840px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --ink:#e8e6e2; --muted:#a3a09b; --line:#33322f;
-      --bg:#141413; --accent:#8ab4dd; --accent-soft:#1c2733;
-    }
+    --paper:#FFFFFF;
+    --band:#F1F5F2;
+    --ink:#1C2320;
+    --muted:#5A6560;
+    --rule:#D8E0DB;
+    --jade:#2E6A57;
+    --jade-deep:#1F4E40;
+    --wrap:920px;
+    --serif:"Newsreader","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
   }
 
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{
-    margin:0;
-    background:var(--bg);
-    color:var(--ink);
-    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
-    font-size:17px;
-    line-height:1.62;
-    -webkit-font-smoothing:antialiased;
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--serif);font-size:18.5px;line-height:1.62;
+    font-optical-sizing:auto;-webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,78,121,.28)}
-  a:hover{border-bottom-color:currentColor}
-  @media (prefers-color-scheme: dark){a{border-bottom-color:rgba(138,180,221,.35)}}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
 
-  /* ---------- masthead ---------- */
-  header.masthead{padding:64px 0 0}
+  a{color:var(--jade);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:rgba(46,106,87,.35)}
+  a:hover{color:var(--jade-deep);text-decoration-color:currentColor}
+  :focus-visible{outline:2px solid var(--jade);outline-offset:3px;border-radius:2px}
+
+  /* header band */
+  .band{background:var(--band);border-bottom:1px solid var(--rule)}
+  .masthead{display:grid;grid-template-columns:148px 1fr;gap:36px;align-items:end;padding:56px 0 34px}
+  .masthead img{width:148px;height:185px;object-fit:cover;display:block;border-radius:2px}
   h1{
-    font-size:2.35rem;line-height:1.12;margin:0 0 6px;
-    font-weight:600;letter-spacing:-.015em;
+    font-weight:500;font-size:2.75rem;line-height:1.05;letter-spacing:-.012em;
+    margin:0 0 10px;font-variation-settings:"opsz" 72;
   }
-  .subtitle{color:var(--muted);font-size:1.02rem;margin:0}
-  nav.topnav{
-    margin:26px 0 0;padding:14px 0 0;border-top:1px solid var(--line);
-    font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  .position{margin:0 0 18px;color:var(--muted);font-size:1.06rem}
+  .links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0;list-style:none;font-family:var(--sans);font-size:.83rem}
+  .links a{text-decoration:none;color:var(--jade);border-bottom:1px solid rgba(46,106,87,.3);padding-bottom:1px}
+  .links a:hover{border-bottom-color:currentColor}
+
+  /* folder tabs */
+  .tabs{display:flex;gap:4px;margin:0 0 -1px;padding:0;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{
+    appearance:none;border:1px solid transparent;border-bottom:none;background:none;
+    font-family:var(--sans);font-size:.88rem;color:var(--muted);
+    padding:10px 18px 11px;border-radius:6px 6px 0 0;cursor:pointer;white-space:nowrap;
+    position:relative;
   }
-  nav.topnav a{margin-right:20px;color:var(--muted);border-bottom:none;display:inline-block}
-  nav.topnav a:hover{color:var(--accent)}
-
-  /* ---------- intro ---------- */
-  .intro{display:flex;gap:38px;align-items:flex-start;margin:40px 0 8px}
-  .intro figure{margin:0;flex:0 0 208px}
-  .intro img{
-    width:208px;height:260px;object-fit:cover;display:block;
-    border-radius:3px;filter:grayscale(8%);
-    box-shadow:0 1px 3px rgba(0,0,0,.10),0 8px 26px rgba(0,0,0,.07);
+  .tab:hover{color:var(--ink)}
+  .tab[aria-selected="true"]{
+    background:var(--paper);color:var(--jade-deep);border-color:var(--rule);font-weight:500;
   }
-  .intro .bio{flex:1;min-width:0}
-  .intro .bio p{margin:0 0 15px}
-  .intro .bio p:first-child{margin-top:-.28em}
-
-  .contact-line{
-    font-size:.93rem;color:var(--muted);margin-top:20px;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  .tab[aria-selected="true"]::before{
+    content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:2px;background:var(--jade);border-radius:6px 6px 0 0;
   }
-  .contact-line a{margin-right:16px;display:inline-block;white-space:nowrap}
+  .no-js-tabs{display:none}
 
-  /* ---------- sections ---------- */
-  section{padding:38px 0 0}
-  h2{
-    font-size:.83rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--muted);margin:0 0 18px;padding-bottom:9px;border-bottom:1px solid var(--line);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  /* panels */
+  main.wrap{padding-top:48px;padding-bottom:24px}
+  .panel{max-width:41rem}
+  .js .panel[hidden]{display:none}
+  .panel > :first-child{margin-top:0}
+  h2{font-weight:500;font-size:1.5rem;line-height:1.25;margin:0 0 18px;font-variation-settings:"opsz" 36}
+  h2:not(:first-child){margin-top:44px}
+  p{margin:0 0 16px}
+
+  /* papers */
+  .paper{padding:0 0 22px;margin:0 0 22px;border-bottom:1px solid var(--rule)}
+  .paper:last-child{border-bottom:none;margin-bottom:0}
+  .paper h3{font-weight:600;font-size:1.22rem;line-height:1.3;margin:0 0 4px;font-variation-settings:"opsz" 24}
+  .meta{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:0 0 8px}
+  details{margin:0}
+  summary{
+    display:inline-flex;align-items:center;gap:7px;cursor:pointer;list-style:none;
+    font-family:var(--sans);font-size:.8rem;color:var(--jade);user-select:none;
   }
-
-  ol.pubs{list-style:none;margin:0;padding:0;counter-reset:pub}
-  ol.pubs > li{
-    position:relative;padding:0 0 20px 0;margin:0 0 20px;
-    border-bottom:1px solid var(--line);
+  summary::-webkit-details-marker{display:none}
+  summary::before{
+    content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;
+    transform:rotate(-45deg);transition:transform .15s ease;margin-right:1px;
   }
-  ol.pubs > li:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}
-  .ptitle{font-weight:600;display:block;margin-bottom:3px}
-  .pmeta{color:var(--muted);font-size:.95rem}
-  .pmeta em{font-style:italic}
-  .me{border-bottom:1px dotted var(--line)}
-  .tag{
-    display:inline-block;font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;
-    background:var(--accent-soft);color:var(--accent);
-    padding:2px 8px;border-radius:3px;margin-left:8px;vertical-align:2px;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-  }
-  .doi{font-size:.87rem;margin-left:2px;white-space:nowrap}
+  details[open] summary::before{transform:rotate(45deg)}
+  summary:hover{color:var(--jade-deep)}
+  details > p{margin:12px 0 0;padding-left:16px;border-left:2px solid var(--jade);font-size:1.02rem;color:#2A322F}
 
-  /* two-column date list */
-  dl.timeline{margin:0;display:grid;grid-template-columns:170px 1fr;gap:4px 22px}
-  dl.timeline dt{color:var(--muted);font-size:.92rem;padding-top:.16em}
-  dl.timeline dd{margin:0 0 10px}
-  dl.timeline dd:last-of-type{margin-bottom:0}
-  dl.timeline .where{color:var(--muted);font-size:.94rem}
+  /* lists with a date column */
+  .rows{list-style:none;margin:0;padding:0}
+  .rows li{display:grid;grid-template-columns:5.5rem 1fr;gap:0 20px;margin:0 0 12px}
+  .rows .when{font-family:var(--sans);font-size:.8rem;color:var(--muted);padding-top:.33em}
+  .rows .note{color:var(--muted)}
 
-  ul.plain{margin:0;padding-left:1.15em}
-  ul.plain li{margin-bottom:7px}
-  ul.plain li:last-child{margin-bottom:0}
+  .pubs li{margin-bottom:18px}
+  .pubs .title{display:block}
+  .pubs .rest{display:block;font-size:.95rem;color:var(--muted)}
+  .pubs .rest a{font-family:var(--sans);font-size:.78rem;margin-left:4px}
 
-  .inline-list{margin:0;color:var(--ink)}
+  .lede{color:var(--muted);font-size:1rem;margin-bottom:24px}
 
-  .skills{display:grid;grid-template-columns:170px 1fr;gap:4px 22px;margin:0}
-  .skills dt{color:var(--muted);font-size:.92rem;padding-top:.16em}
-  .skills dd{margin:0 0 10px}
+  address{font-style:normal}
 
-  .cv-cta{
-    display:inline-block;margin-top:4px;padding:9px 17px;
-    border:1px solid var(--accent);border-radius:3px;color:var(--accent);
-    font-size:.9rem;letter-spacing:.03em;border-bottom:1px solid var(--accent);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-  }
-  .cv-cta:hover{background:var(--accent);color:#fff}
-
-  footer{
-    margin-top:56px;padding:22px 0 60px;border-top:1px solid var(--line);
-    color:var(--muted);font-size:.85rem;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-    display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
-  }
+  footer{border-top:1px solid var(--rule);margin-top:56px;padding:20px 0 56px;font-family:var(--sans);font-size:.78rem;color:var(--muted)}
 
   @media (max-width:640px){
-    body{font-size:16px}
-    header.masthead{padding-top:40px}
-    h1{font-size:1.9rem}
-    .intro{flex-direction:column;gap:24px;align-items:center;text-align:left}
-    .intro figure{flex:none;align-self:flex-start}
-    .intro img{width:150px;height:188px}
-    dl.timeline,.skills{grid-template-columns:1fr;gap:0}
-    dl.timeline dt,.skills dt{margin-top:10px}
-    dl.timeline dd,.skills dd{margin-bottom:8px}
-    nav.topnav a{margin-right:14px;font-size:.8rem}
+    body{font-size:17px}
+    .wrap{padding:0 20px}
+    .masthead{grid-template-columns:92px 1fr;gap:20px;align-items:center;padding:32px 0 24px}
+    .masthead img{width:92px;height:115px}
+    h1{font-size:2rem}
+    .position{font-size:.95rem;margin-bottom:12px}
+    .tabs{gap:0}
+    .tab{padding:9px 9px 10px;font-size:.8rem}
+    main.wrap{padding-top:32px}
+    .rows li{grid-template-columns:1fr}
+    .rows .when{padding-top:0}
   }
+  @media (prefers-reduced-motion:reduce){summary::before{transition:none}}
   @media print{
-    body{background:#fff;color:#000;font-size:11pt}
-    nav.topnav,footer,.cv-cta{display:none}
-    a{color:#000;border:none}
+    .band{background:none}
+    .tabs,footer{display:none}
+    .js .panel[hidden]{display:block}
+    details > p{display:block}
   }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <header class="masthead">
-    <h1>Weiqiang Zhang</h1>
-    <p class="subtitle">PhD Candidate in Economics · Freie Universität Berlin</p>
-    <nav class="topnav">
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#talks">Talks</a>
-      <a href="#experience">Experience</a>
-      <a href="assets/CV_Weiqiang_Zhang.pdf">CV</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <div class="intro">
-    <figure>
-      <img src="assets/photo.jpg" alt="Portrait of Weiqiang Zhang" width="208" height="260">
-    </figure>
-    <div class="bio">
-      <p>I am a PhD candidate in Economics at <strong>Freie Universität Berlin</strong>, where I am supervised by Prof. Dr. Theocharis Grigoriadis at the Institute for East European Studies.</p>
-      <p>My primary research is in the <strong>political economy of institutions</strong> and <strong>development economics</strong>. I study how political institutions — ideological education, the enforcement of everyday rights, the design of state policy — shape economic behaviour, labor market outcomes, and local development, with an empirical focus on China. Methodologically I work with quasi-experimental designs on panel, administrative, and survey data.</p>
-      <p>Alongside this, I maintain an ongoing interest in <strong>energy and environmental economics</strong>, where most of my published work to date is situated, and which I approach from the same institutional angle: how carbon markets, energy transitions, and state policy translate into employment and firm behaviour.</p>
-      <p>Before Berlin I read for a double master's degree at Southeast University and Monash University, and worked as a research assistant at Shanxi University and Southeast University.</p>
-
-      <p class="contact-line">
-        <a href="mailto:weiqiang.zhang@fu-berlin.de">weiqiang.zhang@fu-berlin.de</a>
-        <a href="https://scholar.google.com/citations?user=Fv5ySjcAAAAJ">Google Scholar</a>
-        <a href="https://orcid.org/0000-0002-1690-3701">ORCID</a>
-        <!-- 想再加 SSRN / LinkedIn / GitHub，照着上面一行的格式复制一行改链接即可 -->
-        <a href="assets/CV_Weiqiang_Zhang.pdf">CV (PDF)</a>
-      </p>
+<header class="band">
+  <div class="wrap">
+    <div class="masthead">
+      <img src="assets/photo.jpg" alt="Portrait of Weiqiang Zhang" width="148" height="185">
+      <div>
+        <h1>Weiqiang Zhang</h1>
+        <p class="position">PhD candidate in economics, Freie Universität Berlin</p>
+        <ul class="links">
+          <li><a href="mailto:weiqiang.zhang@fu-berlin.de">weiqiang.zhang@fu-berlin.de</a></li>
+          <li><a href="assets/CV_Weiqiang_Zhang.pdf">CV</a></li>
+          <li><a href="https://scholar.google.com/citations?user=Fv5ySjcAAAAJ">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0002-1690-3701">ORCID</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab" role="tab" id="tab-about" aria-controls="about" aria-selected="true">About</button>
+      <button class="tab" role="tab" id="tab-research" aria-controls="research" aria-selected="false" tabindex="-1">Research</button>
+      <button class="tab" role="tab" id="tab-publications" aria-controls="publications" aria-selected="false" tabindex="-1">Publications</button>
+      <button class="tab" role="tab" id="tab-talks" aria-controls="talks" aria-selected="false" tabindex="-1">Talks and service</button>
     </div>
   </div>
+</header>
 
-  <section id="research">
-    <h2>Research Interests</h2>
-    <dl class="skills">
-      <dt>Primary</dt>
-      <dd>Political Economy · Institutional Economics · Development Economics · Labor Economics</dd>
-      <dt>Further interests</dt>
-      <dd>Energy Economics · Environmental and Climate Policy · Applied Econometrics</dd>
-    </dl>
-  </section>
+<main class="wrap">
 
-  <section id="wip">
-    <h2>Work in Progress</h2>
-    <ol class="pubs">
-      <li>
-        <span class="ptitle">Erasing Class: The Rollback of Marxist Political Education and Labor Market Outcomes in China</span>
-        <!-- 以后上 job market 时，把下面这行末尾的注释去掉就会显示一个 "Job market paper" 标签：
-             <span class="tag">Job market paper</span> -->
-        <span class="pmeta">Solo-authored.</span>
-      </li>
-      <li>
-        <span class="ptitle">The Yield of Yielding: How Enforcing Pedestrian Rights Promotes Local Commerce</span>
-        <span class="pmeta">Solo-authored.</span>
-      </li>
-    </ol>
-  </section>
+  <section class="panel" id="about" role="tabpanel" aria-labelledby="tab-about">
+    <p>I am a PhD candidate in economics at Freie Universität Berlin, supervised by Theocharis Grigoriadis at the Institute for East European Studies. I work on the political economy of China, mostly on how the state shapes what people believe and how markets work.</p>
+    <p>My dissertation has three papers. The first looks at a reform in the mid-1980s that removed class struggle from Chinese high school politics textbooks, and at what it meant for the students who learned from the new books. The second studies cameras that make drivers yield to pedestrians, and what happens to small businesses on the two sides of a street once it becomes easier to cross. The third asks what it costs a country to follow new technologies quickly, using patent data from around the world.</p>
+    <p>Before my PhD I completed a double master's degree at Southeast University and Monash University and worked as a research assistant at Shanxi University and Southeast University.</p>
 
-  <section id="publications">
-    <h2>Refereed Journal Articles</h2>
-    <ol class="pubs">
-      <li>
-        <span class="ptitle">Winner takes all? Understanding the impact of energy transition on employment under the constraint of China's carbon peak target</span>
-        <span class="pmeta">Jianhui Cong, Rui Li, and <span class="me">Weiqiang Zhang</span>. <em>Carbon Balance and Management</em>, forthcoming (2026).
-          <a class="doi" href="https://doi.org/10.1186/s13021-026-00475-9">DOI ↗</a></span>
-      </li>
-      <li>
-        <span class="ptitle">The impacts of the global energy transition on China's energy security in the long-term: Heterogeneous evidence from the supply and consumption sides</span>
-        <span class="pmeta">Xiaoxiao Hu, <span class="me">Weiqiang Zhang</span>, Shengling Zhang, Yu Hao, and Jianhui Cong. <em>Renewable Energy</em>, 255, 123784 (2025).
-          <a class="doi" href="https://doi.org/10.1016/j.renene.2025.123784">DOI ↗</a></span>
-      </li>
-      <li>
-        <span class="ptitle">Possible green-technology innovation motivated by China's pilot carbon market: New evidence from city panel data</span>
-        <span class="pmeta">Jianhui Cong, <span class="me">Weiqiang Zhang</span>, Hongjuan Guo, and Yongbin Zhao. <em>Climate Policy</em>, 24(4), 558–571 (2024).
-          <a class="doi" href="https://doi.org/10.1080/14693062.2023.2273939">DOI ↗</a></span>
-      </li>
-      <li>
-        <span class="ptitle">How do investors in Chinese stock market react to external uncertainty? An event study to the Sino-US disputes</span>
-        <span class="pmeta">Xin Gu, <span class="me">Weiqiang Zhang</span>, and Sang Cheng. <em>Pacific-Basin Finance Journal</em>, 68, 101614 (2021).
-          <a class="doi" href="https://doi.org/10.1016/j.pacfin.2021.101614">DOI ↗</a></span>
-      </li>
-      <li>
-        <span class="ptitle">How do firms respond to COVID-19? First evidence from Suzhou, China</span>
-        <span class="pmeta">Xin Gu, Shan Ying, <span class="me">Weiqiang Zhang</span>, and Yewei Tao. <em>Emerging Markets Finance and Trade</em>, 56(10), 2181–2197 (2020).
-          <a class="doi" href="https://doi.org/10.1080/1540496X.2020.1789455">DOI ↗</a></span>
-      </li>
-      <li>
-        <span class="ptitle">An investment risk analysis of the cross-border power interconnection market in countries along the Belt and Road</span>
-        <span class="pmeta">Xin Gu, <span class="me">Weiqiang Zhang</span>, Jie Jin, and Zhenyao Liu. <em>Journal of Southeast University (Philosophy and Social Science)</em>, 22(03), 82–89 (2020).
-          <a class="doi" href="https://doi.org/10.13916/j.cnki.issn1671-511x.2020.03.009">DOI ↗</a></span>
-      </li>
-    </ol>
-  </section>
-
-  <section id="talks">
-    <h2>Academic Presentations</h2>
-    <dl class="timeline">
-      <dt>2027</dt>
-      <dd>Association for Asian Studies (AAS) Annual Conference <span class="where">— Boston, MA</span> <span class="tag">scheduled</span></dd>
-      <dt>2026</dt>
-      <dd>European Economic Association (EEA) Congress <span class="where">— Dublin, Ireland</span></dd>
-      <dt>2026</dt>
-      <dd>International Economic Association (IEA) World Congress <span class="where">— Belgrade, Serbia</span></dd>
-      <dt>2026</dt>
-      <dd>2nd Berlin PhD Conference in Economics, Berlin School of Economics <span class="where">— Berlin, Germany</span></dd>
-    </dl>
-  </section>
-
-  <section id="schools">
-    <h2>Summer Schools &amp; Workshops</h2>
-    <dl class="timeline">
-      <dt>Aug 2026</dt>
-      <dd>5th ACES Political Economy Summer School, Association for Comparative Economic Studies <span class="where">— Kathmandu, Nepal</span></dd>
-      <dt>2025 – 2026</dt>
-      <dd>Economics Research Workshop, Institute for East European Studies, Freie Universität Berlin <span class="where">— three terms</span></dd>
-    </dl>
-  </section>
-
-  <section id="service">
-    <h2>Refereeing</h2>
-    <p class="inline-list"><em>Climate Policy</em> · <em>Energy Efficiency</em> · <em>Energy Sources, Part B: Economics, Planning, and Policy</em> · <em>Humanities and Social Sciences Communications</em> · <em>The World Economy</em> · <em>Utilities Policy</em></p>
-  </section>
-
-  <section id="experience">
     <h2>Education</h2>
-    <dl class="timeline">
-      <dt>2023 – present</dt>
-      <dd>PhD in Economics, <strong>Freie Universität Berlin</strong> <span class="where">— Supervisor: Prof. Dr. Theocharis Grigoriadis</span></dd>
-      <dt>2019 – 2021</dt>
-      <dd>MSc in International Business, <strong>Southeast University</strong> &amp; <strong>Monash University</strong> <span class="where">— double master's programme</span></dd>
-      <dt>2013 – 2017</dt>
-      <dd>BSc in Auditing, <strong>Shanghai University of International Business and Economics</strong></dd>
-    </dl>
-  </section>
+    <ul class="rows">
+      <li><span class="when">Since 2023</span><span>PhD in Economics, Freie Universität Berlin</span></li>
+      <li><span class="when">2019–2021</span><span>MSc in International Business, Southeast University and Monash University</span></li>
+      <li><span class="when">2013–2017</span><span>BSc in Auditing, Shanghai University of International Business and Economics</span></li>
+    </ul>
 
-  <section id="ra">
-    <h2>Research Experience</h2>
-    <dl class="timeline">
-      <dt>2021 – 2023</dt>
-      <dd>Research Assistant, Shanxi University <span class="where">— climate economics and poverty alleviation; panel and difference-in-differences designs; rural labour force surveys</span></dd>
-      <dt>2020 – 2021</dt>
-      <dd>Research Assistant, Southeast University <span class="where">— projects funded by the National Social Science Foundation of China, State Grid Suzhou, and the Jiangsu Federation of Social Sciences</span></dd>
-      <dt>2019</dt>
-      <dd>Survey Researcher, Institute of Geographic Sciences and Natural Resources Research, Chinese Academy of Sciences <span class="where">— 6th round of the UNEP Rural Labour Force Employment and Rural Development Survey, Shaanxi Province; 50+ household interviews across five counties</span></dd>
-    </dl>
-  </section>
-
-  <section id="skills">
-    <h2>Methods &amp; Software</h2>
-    <dl class="skills">
-      <dt>Methods</dt>
-      <dd>Panel data models (FE/RE, IV, DiD) · Event study · GARCH · DSGE (basic)</dd>
-      <dt>Software</dt>
-      <dd>Stata · MATLAB · R · L<span style="font-size:.85em;vertical-align:.12em">A</span>T<span style="vertical-align:-.22em">E</span>X · CiteSpace</dd>
-      <dt>Languages</dt>
-      <dd>Chinese (native) · English (fluent) · German (basic)</dd>
-    </dl>
-  </section>
-
-  <section id="awards">
-    <h2>Grants, Honors &amp; Awards</h2>
-    <dl class="timeline">
-      <dt>2026</dt>
-      <dd>Travel Grant (€500), Ernst-Reuter-Gesellschaft der Freunde, Förderer und Ehemaligen der Freien Universität Berlin e.&thinsp;V. (ERG)</dd>
-      <dt>2020</dt>
-      <dd>Best Paper Prize, Jiangsu Graduate Academic Innovation Forum</dd>
-      <dt>2016</dt>
-      <dd>Thinking Ability Award, Youth Elite of China 100 (YEC100)</dd>
-    </dl>
-  </section>
-
-  <section id="contact">
     <h2>Contact</h2>
-    <p>
+    <address>
       Institute for East European Studies<br>
-      School of Business &amp; Economics, Freie Universität Berlin<br>
-      Garystraße 55, 14195 Berlin, Germany
-    </p>
-    <p><a href="mailto:weiqiang.zhang@fu-berlin.de">weiqiang.zhang@fu-berlin.de</a></p>
-    <p><a class="cv-cta" href="assets/CV_Weiqiang_Zhang.pdf">Download full CV (PDF)</a></p>
+      School of Business and Economics, Freie Universität Berlin<br>
+      Garystraße 55, 14195 Berlin, Germany<br>
+      <a href="mailto:weiqiang.zhang@fu-berlin.de">weiqiang.zhang@fu-berlin.de</a>
+    </address>
   </section>
 
-  <footer>
-    <span>© 2026 Weiqiang Zhang</span>
-    <span>Last updated: October 2026</span>
-  </footer>
+  <section class="panel" id="research" role="tabpanel" aria-labelledby="tab-research" hidden>
+    <h2>Work in progress</h2>
 
-</div>
+    <article class="paper">
+      <h3>One Street, Two Markets</h3>
+      <p class="meta">Draft available on request</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>Market integration lets buyers reach more sellers, but it can leave fewer sellers in the market. I study both effects on city streets, whose two sides become one market when cameras compel drivers to yield to pedestrians. Combining 4,369 verified camera sites in 258 Chinese cities with registrations of 9.9 million small businesses nearby, I compare crossings where cameras have started with crossings where they have not. Shops lining the street keep their number, while the blocks behind them lose 3 percent of their businesses in the first year and 6 percent in the second, mainly because fewer open. Closures rise only on the side that had fewer shops. The openings lost are those of businesses that would have lasted, and the range of store types is unchanged. A model with fixed storefronts and sunk entry costs accounts for these patterns. Easier access leaves fewer businesses but no less choice.</p>
+      </details>
+    </article>
+
+    <article class="paper">
+      <h3>Erasing Class: The Rollback of Marxist Political Education and Labor Market Outcomes in China</h3>
+      <details>
+        <summary>Abstract</summary>
+        <p>In the mid-1980s China removed class struggle and Marxist political economy from its high school politics textbooks, while the lessons on patriotism and loyalty stayed. This paper asks how the change shaped the beliefs and later working lives of the cohorts who learned from the new books, using census and survey data.</p>
+      </details>
+    </article>
+
+    <article class="paper">
+      <h3>The Price of Following</h3>
+      <details>
+        <summary>Abstract</summary>
+        <p>China files more patents than any other country, yet new technological directions are rarely set there. What it does well is follow, moving quickly into technologies that first appear abroad. Using global patent data, this project asks what that speed costs, and whether inventors who follow foreign breakthroughs are drawn away from work at the frontier.</p>
+      </details>
+    </article>
+  </section>
+
+  <section class="panel" id="publications" role="tabpanel" aria-labelledby="tab-publications" hidden>
+    <h2>Refereed articles</h2>
+    <p class="lede">These articles come out of collaborations that began when I was a research assistant at Shanxi University and Southeast University.</p>
+    <ul class="rows pubs">
+      <li><span class="when">2026</span><span><span class="title">Winner takes all? Understanding the impact of energy transition on employment under the constraint of China's carbon peak target</span><span class="rest">with Jianhui Cong and Rui Li. <em>Carbon Balance and Management</em> 21, 91. <a href="https://doi.org/10.1186/s13021-026-00475-9">DOI</a></span></span></li>
+      <li><span class="when">2025</span><span><span class="title">The impacts of the global energy transition on China's energy security in the long-term: Heterogeneous evidence from the supply and consumption sides</span><span class="rest">with Xiaoxiao Hu, Shengling Zhang, Yu Hao and Jianhui Cong. <em>Renewable Energy</em> 255, 123784. <a href="https://doi.org/10.1016/j.renene.2025.123784">DOI</a></span></span></li>
+      <li><span class="when">2024</span><span><span class="title">Possible green-technology innovation motivated by China's pilot carbon market: New evidence from city panel data</span><span class="rest">with Jianhui Cong, Hongjuan Guo and Yongbin Zhao. <em>Climate Policy</em> 24(4), 558–571. <a href="https://doi.org/10.1080/14693062.2023.2273939">DOI</a></span></span></li>
+      <li><span class="when">2021</span><span><span class="title">How do investors in Chinese stock market react to external uncertainty? An event study to the Sino-US disputes</span><span class="rest">with Xin Gu and Sang Cheng. <em>Pacific-Basin Finance Journal</em> 68, 101614. <a href="https://doi.org/10.1016/j.pacfin.2021.101614">DOI</a></span></span></li>
+      <li><span class="when">2020</span><span><span class="title">How do firms respond to COVID-19? First evidence from Suzhou, China</span><span class="rest">with Xin Gu, Shan Ying and Yewei Tao. <em>Emerging Markets Finance and Trade</em> 56(10), 2181–2197. <a href="https://doi.org/10.1080/1540496X.2020.1789455">DOI</a></span></span></li>
+      <li><span class="when">2020</span><span><span class="title">An investment risk analysis of the cross-border power interconnection market in countries along the Belt and Road</span><span class="rest">with Xin Gu, Jie Jin and Zhenyao Liu. <em>Journal of Southeast University (Philosophy and Social Science)</em> 22(3), 82–89, in Chinese. <a href="https://doi.org/10.13916/j.cnki.issn1671-511x.2020.03.009">DOI</a></span></span></li>
+    </ul>
+  </section>
+
+  <section class="panel" id="talks" role="tabpanel" aria-labelledby="tab-talks" hidden>
+    <h2>Presentations</h2>
+    <ul class="rows">
+      <li><span class="when">2027</span><span>Association for Asian Studies Annual Conference, Boston <span class="note">(scheduled)</span></span></li>
+      <li><span class="when">2026</span><span>European Economic Association Congress, Dublin</span></li>
+      <li><span class="when">2026</span><span>International Economic Association World Congress, Belgrade <span class="note">(also session chair)</span></span></li>
+      <li><span class="when">2026</span><span>Berlin PhD Conference in Economics, Berlin School of Economics</span></li>
+    </ul>
+
+    <h2>Summer schools and workshops</h2>
+    <ul class="rows">
+      <li><span class="when">2026</span><span>ACES Political Economy Summer School, Association for Comparative Economic Studies, Kathmandu</span></li>
+      <li><span class="when">2025–2026</span><span>Economics Research Workshop, Institute for East European Studies, Freie Universität Berlin</span></li>
+    </ul>
+
+    <h2>Refereeing</h2>
+    <p><em>Climate Policy</em>, <em>Energy Efficiency</em>, <em>Energy Sources, Part B</em>, <em>Humanities and Social Sciences Communications</em>, <em>The World Economy</em>, <em>Utilities Policy</em></p>
+
+    <h2>Grants and awards</h2>
+    <ul class="rows">
+      <li><span class="when">2026</span><span>Travel Grant, Ernst-Reuter-Gesellschaft, Freie Universität Berlin</span></li>
+      <li><span class="when">2020</span><span>Best Paper Prize, Jiangsu Graduate Academic Innovation Forum</span></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Last updated December 2026</div>
+</footer>
+
+<script>
+(function(){
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var ids = tabs.map(function(t){ return t.getAttribute('aria-controls'); });
+
+  function select(id, focus){
+    if (ids.indexOf(id) < 0) id = 'about';
+    tabs.forEach(function(t){
+      var on = t.getAttribute('aria-controls') === id;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      if (on && focus) t.focus();
+    });
+  }
+
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){
+      var id = t.getAttribute('aria-controls');
+      if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+      select(id);
+    });
+    t.addEventListener('keydown', function(e){
+      var k = e.key, n = null;
+      if (k === 'ArrowRight') n = (i + 1) % tabs.length;
+      if (k === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
+      if (k === 'Home') n = 0;
+      if (k === 'End') n = tabs.length - 1;
+      if (n !== null){
+        e.preventDefault();
+        var id = tabs[n].getAttribute('aria-controls');
+        history.replaceState(null, '', '#' + id);
+        select(id, true);
+      }
+    });
+  });
+
+  window.addEventListener('hashchange', function(){ select(location.hash.slice(1)); });
+  select(location.hash.slice(1));
+})();
+</script>
 </body>
 </html>
